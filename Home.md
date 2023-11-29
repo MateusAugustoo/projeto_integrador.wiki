@@ -7,7 +7,7 @@
 Nome | Responsabilidade | E-mail | Github
 -- | -- | -- | --
 Ian Max | Testes | ianmaxrodrigues27@gmail.com | @Todhy
-Ryquelme| Testes | 
+Ryquelme| Testes | caan.2022119minf32@aluno.ifpi.edu.br | @Ryquelme
 Cinara  | Cronograma de Andamento | caang.2022119minf08@alunoifpi.edu.br | @CinaraChristina
 Mateus  |
 Caio Gabriel|
