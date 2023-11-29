@@ -4,4 +4,5 @@ Welcome to the projeto_integrador wiki!
 
 Nome | Responsabilidade | E-mail | Github
 -- | -- | -- | --
-Ian Max | Documento de Visão | ianmaxrodrigues27@gmail.com | @fulano
+Ian Max | Testes | ianmaxrodrigues27@gmail.com | @Todhy
+Ryquelme| Testes | 
