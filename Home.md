@@ -11,3 +11,4 @@ Ryquelme| Testes |
 Cinara  | Cronograma de Andamento | caang.2022119minf08@alunoifpi.edu.br | @
 Mateus  |
 Caio Gabriel|
+Ariadina|
