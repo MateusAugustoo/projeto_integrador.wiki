@@ -25,4 +25,4 @@ O escopo deste documento inclui a descrição da arquitetura de alto nível do s
 
 # 3. Visão Logica
 ## 3.1 Classe
-![DiagramaDeClass](https://github.com/MateusAugustoo/projeto_integrador/assets/110947775/f41fbc78-72a9-4372-bb5a-fff020571afb)
+![DiagramaDeClass](https://github-production-user-asset-6210df.s3.amazonaws.com/110947775/271796610-f41fbc78-72a9-4372-bb5a-fff020571afb.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIWNJYAX4CSVEH53A%2F20231129%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20231129T171609Z&X-Amz-Expires=300&X-Amz-Signature=22323d70fd45ee57e95fbc152f251a72e4cd233ff41c5d601af1392360065971&X-Amz-SignedHeaders=host&actor_id=121727611&key_id=0&repo_id=697524325)
