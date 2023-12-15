@@ -14,6 +14,8 @@ O escopo deste documento inclui a descrição da arquitetura de alto nível do s
 | Caso de Uso | Descrição |
 | --- | --- |
 | Cadastro de Usuário | Permite que novos usuários se cadastrem na plataforma fornecendo informações como nome, email e senha. |
+|                     | Usuário deve fornecer uma senha de no mínimo 6 caracteres, junto á um email valido |
+|                     | caso esse email ou a senha não esteja com forme descrita ira informa ao usuario que esta incorreta as informações |
 | Cadastro de Produtos | Permite que os usuários listem dispositivos eletrônicos para venda, incluindo detalhes como marca, modelo, condição e preço. |
 | Navegação Drawer | Oferece aos usuários um menu lateral para navegar facilmente entre diferentes seções do software. |
 | Rastreamento de Compras | Permite aos usuários acompanhar o status de suas compras, desde a confirmação do pedido até a entrega. |
